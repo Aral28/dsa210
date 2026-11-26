@@ -1,0 +1,12 @@
+# Ham ekstreler kişisel bilgi içerir (ad, TCKN, adres, IBAN) — ASLA commit'leme
+data/raw/*
+!data/raw/.gitkeep
+*.pdf
+!reports/*.pdf
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store

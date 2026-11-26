@@ -1,7 +1,8 @@
-"""Midas aylık hesap ekstrelerini (PDF) CSV tablolarına çevirir.
-Kullanım: python src/parse_midas.py data/raw data/processed
-Not: Kişisel bilgiler (ad, TCKN, adres, IBAN) çıktılara yazılmaz.
-Gereksinim: poppler-utils (pdftotext)
+"""Converts Midas monthly account statements (PDF) into CSV tables.
+Usage: python src/parse_midas.py data/raw data/processed
+Note: Personal information (name, national ID, address, IBAN) is never written to the outputs.
+Requires: poppler-utils (pdftotext)
+The regexes match the Turkish labels used in the Midas statements, so they stay in Turkish.
 """
 import subprocess, re, sys, glob, csv
 from datetime import datetime

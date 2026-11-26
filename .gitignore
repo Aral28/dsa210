@@ -1,4 +1,4 @@
-# Ham ekstreler kişisel bilgi içerir (ad, TCKN, adres, IBAN) — ASLA commit'leme
+# Raw statements contain personal information (name, national ID, address, IBAN) — NEVER commit them
 data/raw/*
 !data/raw/.gitkeep
 *.pdf
